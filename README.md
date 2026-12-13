@@ -21,7 +21,8 @@ namespace HigherMathematics
             "Linear Algebra",
             "Probability Theory",
             "Algebraic Structures",
-            "Differential Equations"
+            "Differential Equations",
+            "Black Magic"
         };
 
         public void CalculateExponential(int monsterUltraStrawberryDreamsCans)
@@ -45,15 +46,6 @@ namespace HigherMathematics
     }
 }
 ```
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=ffffff&height=1" width="1010" alt="divider" />
-</div>
-
-<div align="right">
-
-<sub><i>The fundamental Gaussian integral over the entire real line:</i></sub> $\displaystyle \int_{-\infty}^{\infty} e^{-x^2} \, dx = \sqrt{\pi}$
-
-</div>
 
  <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=ffffff&height=1" width="1010" alt="divider" />
